@@ -4,9 +4,10 @@ pydantic
 scikit-learn
 networkx
 pandas
+numpy
 faker
 python-dotenv
 websockets
 groq
 httpx
-numpy
+
