@@ -160,5 +160,5 @@ curl -X POST "http://localhost:8000/simulate/inject?scenario=3"
 ## Technical Architecture & Decisions
 
 1. **Isolation Forest Model:** Used for unsupervised transaction fraud detection. By training on typical spending profiles, the model dynamically scores anomalies without requiring labeled historical fraud logs.
-2. **Graph Theory for Correlation:** NetworkX builds a real-time entity relation graph. Correlating shared devices, IPs, and destinations reduces the SOC false positive rate from SIEM averages (90%+) down to under 10%.
+2. **Graph Theory for Correlation::** NetworkX builds a real-time entity relation graph. Correlating shared devices, IPs, and destinations reduces the SOC false positive rate from SIEM averages (90%+) down to under 10%.
 3. **Groq LLM Explanations:** Employs Groq (`llama-3.3-70b-versatile`) with a system instructions prompt, offering ultra-low-latency explanations. Fallback heuristics ensure robust operations even without internet connectivity.
