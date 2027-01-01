@@ -32,7 +32,7 @@ CyberCorr is a real-time, full-stack AI cybersecurity and fraud correlation plat
   └────────────────────────┬────────────────────────────────────────┘
                            │ HTTP + WebSocket (port 5173 → 8000)
   ┌────────────────────────▼────────────────────────────────────────┐
-  │                      BACKEND (FastAPI :8000)                    │
+  │                    BACKEND (FastAPI :8000)                      │
   │                                                                 │
   │  ┌─────────────┐  ┌──────────────┐  ┌──────────────────────┐    │
   │  │  Simulator  │  │  Correlator  │  │   Alert Manager      │    │
